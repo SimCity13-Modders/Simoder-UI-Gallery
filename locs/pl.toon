@@ -1,0 +1,50 @@
+toolTitle: Galeria UI Simoder
+toolDesc: Przeglądaj oryginalne komponenty SimCity UiKit oraz modów w osobnym oknie z drzewem folderów, dokumentacją, Playgroundem i przykładami Luau/TSX/JSX.
+openLabel: Otwórz Galerię UI
+searchPlaceholder: Szukaj folderów, komponentów, przykładów...
+mirrorLabel: Podgląd w grze
+resetLabel: Resetuj
+drawerHide: Zwiń drzewo
+drawerShow: Pokaż drzewo
+inspectPanelLabel: Panel Inspectora
+pickElementLabel: Zbadaj element
+backdropLabel: Tło sceny podglądu
+backdropLight: Jasny panel
+backdropDark: Ciemny HUD
+backdropContrast: Kontrastowe tło
+tabPlayground: Playground
+tabDocs: Dokumentacja
+tabExamples: Przykłady
+copyCodeLabel: Kopiuj kod
+copiedNotice: Kod przykładu został skopiowany do schowka systemowego.
+inspectorPending: UI Inspector wymaga zatwierdzenia przez użytkownika w oknie Mody -> Dev UI Mods przed użyciem.
+inspectorDisabled: Mod simoder.ui_inspector jest wyłączony w oknie Mody. Włącz go i kliknij ponownie.
+inspectorDenied: Mod simoder.ui_inspector został odrzucony w oknie Mody. Zatwierdź go ponownie, aby użyć Inspectora.
+inspectorMissing: Mod simoder.ui_inspector nie został znaleziony w katalogu mods/.
+dismissLabel: Zamknij komunikat
+noMatches: Brak komponentów lub przykładów pasujących do wyszukiwania.
+noControls: Ten komponent nie definiuje edytowalnych właściwości w Playgroundzie.
+eventsTitle: Dziennik zdarzeń na żywo
+eventsEmpty: Wejdź w interakcję z komponentem na scenie, aby zarejestrować zdarzenia scrui i UiKit.
+propsRefTitle: Specyfikacja właściwości (Props)
+sourceRefLabel: Oryginalny zasób gry:
+customNotesTitle: Nadpisywanie stylów i zagnieżdżanie dzieci
+windowMinimize: Minimalizuj
+windowMaximize: Maksymalizuj
+windowRestore: Przywróć
+windowClose: Zamknij
+colComponent: Komponent
+colOrigin: Pochodzenie
+originVanilla: VANILLA
+originCustom: SIMODER
+originMod: MOD
+compareOnLabel: Porównanie: Vanilla vs Custom
+compareOffLabel: Porównaj: Vanilla vs Custom
+resetSizeLabel: Rozmiar 1:1 Vanilla
+codeLangLabel: Język
+vanillaPreviewLabel: Vanilla (Oryginalny Obraz / Rozciągany)
+customPreviewLabel: Custom (Skalowalny 9-Slice / Wektor)
+docOverviewTitle: Opis i Źródło
+docPropsTitle: Kontrakt Właściwości
+docStylingTitle: Stylowanie i Kompozycja Dzieci
+emptyGalleryNotice: Brak zarejestrowanych komponentów UI. Włącz Simoder Base lub mod rejestrujący strony galerii.

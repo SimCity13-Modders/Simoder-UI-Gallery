@@ -1,0 +1,50 @@
+toolTitle: Simoder UI Gallery
+toolDesc: Explore genuine SimCity UiKit & mod components in a standalone window with nested folders, documentation, playground, and Luau/TSX/JSX examples.
+openLabel: Open UI Gallery
+searchPlaceholder: Search folders, components, examples...
+mirrorLabel: Mirror in Game
+resetLabel: Reset Props
+drawerHide: Hide Drawer
+drawerShow: Show Drawer
+inspectPanelLabel: Inspect Panel
+pickElementLabel: Pick Element
+backdropLabel: Stage Backdrop
+backdropLight: Light Panel
+backdropDark: Dark HUD
+backdropContrast: Contrast Slate
+tabPlayground: Playground
+tabDocs: Documentation
+tabExamples: Examples
+copyCodeLabel: Copy Code
+copiedNotice: Code snippet copied to system clipboard.
+inspectorPending: UI Inspector requires user approval in Mods UI -> Dev UI Mods before it can inspect elements.
+inspectorDisabled: UI Inspector is currently disabled in Mods UI. Enable simoder.ui_inspector and click Inspect again.
+inspectorDenied: UI Inspector was denied in Mods UI. Re-approve simoder.ui_inspector to use it.
+inspectorMissing: Mod simoder.ui_inspector is not installed in mods/.
+dismissLabel: Dismiss
+noMatches: No components or examples match your search query.
+noControls: This component has no editable playground properties.
+eventsTitle: Live Interaction Events
+eventsEmpty: Interact with the component on stage to record scrui & UiKit events.
+propsRefTitle: Properties Contract
+sourceRefLabel: Native Game Source:
+customNotesTitle: Styling & Child Composition
+windowMinimize: Minimize
+windowMaximize: Maximize
+windowRestore: Restore
+windowClose: Close
+colComponent: Component
+colOrigin: Origin
+originVanilla: VANILLA
+originCustom: SIMODER
+originMod: MOD
+compareOnLabel: Comparing: Vanilla vs Custom
+compareOffLabel: Compare: Vanilla vs Custom
+resetSizeLabel: 1:1 Vanilla Size
+codeLangLabel: Language
+vanillaPreviewLabel: Vanilla (Original Image / Stretched)
+customPreviewLabel: Custom (Scalable 9-Slice / Vector)
+docOverviewTitle: Overview & Source
+docPropsTitle: Properties Contract
+docStylingTitle: Styling & Child Composition
+emptyGalleryNotice: No UI components registered yet. Enable Simoder Base or a mod exposing gallery pages.

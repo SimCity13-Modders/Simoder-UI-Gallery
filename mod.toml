@@ -1,0 +1,15 @@
+schemaVersion = 2
+format = "simoder.authoring"
+
+[metadata]
+id = "simoder.ui_gallery"
+name = "Simoder UI Gallery (DevTools)"
+author = "Simoder"
+version = "0.2.0"
+description = "Standalone non-modal UI component gallery built 100% on native SimCity scrui controls with nested folders, per-component documentation, interactive playground, and Luau/TSX/JSX examples"
+
+[scripts]
+language = "luau"
+entry = "scripts/init.luau"
+memoryMiB = 16
+budgetMs = 8
