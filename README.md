@@ -2,9 +2,9 @@
 
 Simoder UI Gallery is a developer mod for SimCity (2013). It opens a standalone, non-modal window for browsing native SimCity `scrui` controls exposed through Simoder, exploring Simoder UI Kit components, and previewing components from other mods. Simoder Base supplies the main catalog.
 
-![Workflow diagram showing components from Simoder Base and other mods feeding a searchable catalog with Playground, Documentation, and Examples views](docs/gallery-workflow.png)
+![Simoder UI Gallery in SimCity showing the component drawer and the StandardButton playground](docs/gallery-in-game.png)
 
-*Workflow diagram.*
+*The StandardButton playground in SimCity (2013).*
 
 ## Requirements and installation
 
@@ -27,6 +27,8 @@ Use the search box or expand folders in the navigation drawer. Search matches na
 | **Examples** | Open a rendered example and use **Language** and **Copy Code** to copy available Luau, TSX, or JSX snippets. The preview comes from the registered renderer, and the snippets are supplied by the entry author. |
 
 Use **Mirror in Game** to display the active preview in the game HUD. Turn it off or close the Gallery to remove the mirror. Gallery interface strings are available in English and Polish.
+
+![Workflow diagram showing components from Simoder Base and other mods feeding a searchable catalog with Playground, Documentation, and Examples views](docs/gallery-workflow.png)
 
 ## Register a component from your mod
 
