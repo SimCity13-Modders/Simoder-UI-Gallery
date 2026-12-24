@@ -66,3 +66,18 @@ end)
 Use `path` for explicit folder segments, `props` and `notes` for documentation, and `examples` for named snippets and previews. An example renderer receives `kit` first and the current entry state second. The `codeLuau`, `codeTsx`, and `codeJsx` fields supply the snippets displayed by the language picker.
 
 See the [Simoder SDK](https://github.com/SimCity13-Modders/Simoder-SDK) for API declarations and the [example mod installation guide](https://github.com/SimCity13-Modders/Simoder-Mod-Examples#installation) for runnable examples of the mod folder layout.
+
+## Tests
+
+Focused Luau tests live under `tests/`:
+
+- `tests/tree_model_tests.luau` covers drawer path resolution, nested folders, search matching, origin labels and selection/expansion state.
+- `tests/registration_tests.luau` covers owner-scoped registration, update/unregister/revoke behavior, the rendered Launcher window and tabs, and that examples come only from `examples`.
+
+They run in the shared Luau VM harness from the [Simoder-DevTools](https://github.com/SimCity13-Modders/Simoder-DevTools) checkout:
+
+```powershell
+cargo test -p simoder-base-packager --test gallery_tests
+```
+
+Use the sibling checkout layout (or set `SIMODER_UI_GALLERY_DIR` and `SIMODER_BASE_DIR`).

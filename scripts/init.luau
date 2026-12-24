@@ -25,21 +25,6 @@ local function normalizeExamples(spec)
     if type(spec.examples) == "table" and #spec.examples > 0 then
         return spec.examples
     end
-    if type(spec.usageLuau) == "string" or type(spec.usageTsx) == "string" then
-        return {
-            {
-                id = "default_usage",
-                title = "Basic Usage",
-                description = tostring(spec.description or ""),
-                codeLuau = tostring(spec.usageLuau or ""),
-                codeTsx = tostring(spec.usageTsx or ""),
-                codeJsx = tostring(spec.usageJsx or spec.usageTsx or ""),
-                render = function(kit)
-                    return spec.render(cloneFlatTable(spec.initialState), kit)
-                end,
-            },
-        }
-    end
     return {}
 end
 
